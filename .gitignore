@@ -1,8 +1,11 @@
-
 # Playwright
 node_modules/
+.playwright-mcp/
 /test-results/
 /playwright-report/
+/allure-results/
+/allure-report/
+/screenshots/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/

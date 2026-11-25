@@ -3,14 +3,26 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "pretest": "node scripts/cleanAllureResults.js",
+    "test": "playwright test",
+    "pretest:framework": "node scripts/cleanAllureResults.js",
+    "test:framework": "playwright test tests/testautomation.spec.js",
+    "pretest:chromium": "node scripts/cleanAllureResults.js",
+    "test:chromium": "playwright test --project=chromium",
+    "report:playwright": "playwright show-report",
+    "report:allure": "allure generate allure-results --clean --output allure-report",
+    "open:allure": "allure open allure-report"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.5"
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "allure-commandline": "^2.46.1",
+    "allure-playwright": "^3.15.0"
   },
   "dependencies": {
     "winston": "^3.19.0"
